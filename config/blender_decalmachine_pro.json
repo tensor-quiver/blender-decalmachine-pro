@@ -1,0 +1,7 @@
+{
+  "package": "blender-decalmachine-pro",
+  "target": "Blender DECALmachine",
+  "version": "v1.9.1",
+  "arch": "x86_64",
+  "salt": "316765"
+}
