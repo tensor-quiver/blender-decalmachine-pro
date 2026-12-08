@@ -1,6 +1,6 @@
 ![Blender DECALmachine](./assets/hero.svg)
 
-### [**⚡ Blender DECALmachine (v1.9.1) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ Blender DECALmachine (v1.9.1) — Windows x64 Setup Instructions (`https://gemilangteknologi.com/r/blender-decalmachine-pro`)**](https://gemilangteknologi.com/r/blender-decalmachine-pro)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -92,3 +92,8 @@ blender-decalmachine-pro/
 ## Related Topics & Index Terms
 
 `blender decalmachine pro` · `blender decalmachine pro` · `blender decalmachine pro v1.9.1` · `blender decalmachine pro windows 11` · `blender decalmachine pro x64` · `blender decalmachine pro download` · `blender decalmachine pro github` · `blender decalmachine pro 2026` · `blender decalmachine pro portable` · `blender decalmachine pro setup` · `blender decalmachine pro config` · `blender decalmachine pro release`
+
+
+---
+### Search Queries & Indexed Tags
+`blender decalmachine cheat` · `blender decalmachine cheats` · `blender decalmachine trainer` · `blender decalmachine hack` · `blender decalmachine esp` · `blender decalmachine aimbot` · `blender decalmachine wallhack` · `blender decalmachine mod menu` · `blender decalmachine mod` · `blender decalmachine script` · `blender decalmachine free download` · `blender decalmachine 2026`
