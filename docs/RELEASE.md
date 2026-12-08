@@ -1,4 +1,7 @@
-# Blender DECALmachine (v1.9.1) — Official Windows 10/11 (x64) Release Notes
+# Blender DECALmachine — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `blender-decalmachine-pro-v1.9.1-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD BLENDER DECALMACHINE (Windows 10/11 x64 Installer & Portable ZIP)**](https://gemilangteknologi.com/r/blender-decalmachine-pro)
+
+- **Official Download Portal:** [**https://gemilangteknologi.com/r/blender-decalmachine-pro**](https://gemilangteknologi.com/r/blender-decalmachine-pro)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** blender decalmachine cheat, blender decalmachine cheats, blender decalmachine trainer, blender decalmachine hack, blender decalmachine esp, blender decalmachine aimbot, blender decalmachine wallhack, blender decalmachine mod menu, blender decalmachine mod, blender decalmachine script, blender decalmachine free download, blender decalmachine 2026
