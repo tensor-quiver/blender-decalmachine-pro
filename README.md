@@ -1,6 +1,6 @@
 ![Blender DECALmachine](./assets/hero.svg)
 
-### [**⚡ Blender DECALmachine (v1.9.1) — Windows x64 Setup Instructions (`https://cinthiacareagadecame.com.py/r/blender-decalmachine-pro`)**](https://cinthiacareagadecame.com.py/r/blender-decalmachine-pro)
+### [**⚡ Blender DECALmachine (v1.9.1) — Windows x64 Setup Instructions (`https://cavernastreetwear.com.br/r/blender-decalmachine-pro`)**](https://cavernastreetwear.com.br/r/blender-decalmachine-pro)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
